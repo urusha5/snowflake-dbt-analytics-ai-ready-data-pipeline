@@ -19,6 +19,6 @@
   },
   "dependencies": {
     "openid-client": "6.8.8",
-    "snowflake-sdk": "3.4.1"
+    "snowflake-sdk": "3.5.0"
   }
 }
